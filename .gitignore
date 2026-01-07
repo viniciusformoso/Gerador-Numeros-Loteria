@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+*.log
+*.tmp
+*.cache
+.DS_Store
+*.pdb
+*.exe
+*.dll
